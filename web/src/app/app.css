@@ -1,11 +1,20 @@
+html, body { margin: 0; }
+
 .visitor-app, .map-view, .visitor-list {
   box-sizing: border-box;
   background: var(--app-bg-page);
   color: var(--app-text-primary);
   font: var(--app-regular) var(--app-body) / var(--app-leading) var(--app-font);
 }
-.visitor-app { height: 100dvh; display: flex; flex-direction: column; }
-.visitor-stage { flex: 1; min-height: 0; position: relative; isolation: isolate; overflow: auto; }
+/* 上端・左右はここ、下端は TabBar で一度だけ確保する。 */
+.visitor-app {
+  height: 100dvh;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.visitor-stage { flex: 1; min-height: 0; min-width: 0; position: relative; isolation: isolate; overflow: auto; }
 .visitor-map { height: 100%; }
 .visitor-overlay { position: absolute; inset-inline: 0; bottom: 0; max-height: 65%; overflow: auto; }
 .visitor-app .app-action, .map-view .app-action, .visitor-list .app-action {

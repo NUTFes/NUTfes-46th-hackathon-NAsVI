@@ -46,8 +46,8 @@ onBeforeUnmount(() => clearTimeout(timer));
 }
 .nv-toast--floating {
   position: fixed;
-  left: var(--app-space-4, 16px);
-  right: var(--app-space-4, 16px);
+  left: calc(env(safe-area-inset-left) + var(--app-space-4, 16px));
+  right: calc(env(safe-area-inset-right) + var(--app-space-4, 16px));
   bottom: calc(var(--app-tab-height, 72px) + var(--app-space-4, 16px) + env(safe-area-inset-bottom));
   z-index: 10;
 }
