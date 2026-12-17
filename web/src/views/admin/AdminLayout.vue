@@ -38,7 +38,9 @@ function reloadPage() { window.location.reload(); }
 
 <style scoped>
 .admin-layout {
+  box-sizing: border-box;
   min-height: 100dvh;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
   background: var(--admin-bg);
   color: var(--admin-text);
   font-family: var(--admin-font);

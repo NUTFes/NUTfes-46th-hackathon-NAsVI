@@ -254,9 +254,9 @@ onBeforeUnmount(() => {
 </template>
 
 <style scoped>
-.tags-page { min-height: 100dvh; display: flex; align-items: flex-end; background: var(--app-bg-page); color: var(--app-text-primary); font-family: var(--app-font); font-size: var(--body-size); }
+.tags-page { min-height: 0; display: flex; align-items: flex-end; background: var(--app-bg-page); color: var(--app-text-primary); font-family: var(--app-font); font-size: var(--body-size); }
 .tags-page * { box-sizing: border-box; }
-.tags-sheet { width: 100%; max-height: 100dvh; overflow-y: auto; padding: var(--space-4); border: 1px solid var(--app-border-subtle); border-radius: var(--sheet-radius) var(--sheet-radius) 0 0; background: var(--app-bg-surface); box-shadow: var(--shadow); }
+.tags-sheet { width: 100%; padding: var(--space-4); border: 1px solid var(--app-border-subtle); border-radius: var(--sheet-radius) var(--sheet-radius) 0 0; background: var(--app-bg-surface); box-shadow: var(--shadow); }
 .sheet-handle { width: var(--touch); height: var(--space-1); margin: 0 0 var(--space-4); border-radius: var(--radius); background: var(--app-border-subtle); }
 .sheet-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--space-3); }
 h1, h2, p { margin: 0; }
